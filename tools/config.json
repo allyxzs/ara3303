@@ -1,0 +1,33 @@
+{
+ "n": 3303,
+ "name": "Sequences Challenge Generator",
+ "function": "generates deterministic arithmetic sequence challenges with score, time budget and a seed target",
+ "palette": "#38bdf8",
+ "layout": "orbit",
+ "port": 33030,
+ "defaults": [
+  7.0,
+  3.0,
+  10.0,
+  2.0
+ ],
+ "result": [
+  792.0,
+  300.0,
+  20.0,
+  15.0
+ ],
+ "inputs": [
+  "Seed (any number)",
+  "Difficulty (1-5)",
+  "Questions",
+  "Minutes per question"
+ ],
+ "outputs": [
+  "Seed target",
+  "Max score",
+  "Time budget (min)",
+  "Points per minute"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 96 H44 V72 H70 V48 H106\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"9\"/></svg>"
+}
